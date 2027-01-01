@@ -4,6 +4,7 @@ Author: Saif Wael · Group <n> · 1 January 2027
 ## 1. Today’s site
 The old site is a set of hand-edited pages: the book list is out of date, it is slow on phones, and customers cannot order or ask to be notified when a book is back.
 
+ِsolved the comment 
 My current lab page has a title, a short description and a “Notify me” email form. The audit found one failed check and two diagnostics:
 1. **No meta description** (`<head>` of `index.html`): search engines have no summary of the page that I wrote.
 2. **Largest Contentful Paint element, 870 ms:** this is within the good range, but should be watched as images are added.
